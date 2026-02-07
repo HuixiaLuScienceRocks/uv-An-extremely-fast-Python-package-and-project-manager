@@ -1,6 +1,6 @@
 # uv
 
-## An-extremely-fast-Python-package-and-project-manager
+## An-extremely-fast-Python-package-and-project-manager, written in Rust.
 ## https://docs.astral.sh/uv/
 
 ## Highlights of uv:
